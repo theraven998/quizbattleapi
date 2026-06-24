@@ -1,0 +1,1442 @@
+[
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el planeta más cercano al Sol?",
+    "options": [
+      "Tierra",
+      "Mercurio",
+      "Venus",
+      "Marte"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el símbolo químico del oxígeno?",
+    "options": [
+      "Ox",
+      "Og",
+      "On",
+      "O"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+    "options": [
+      "Nitrógeno",
+      "Oxígeno",
+      "Hidrógeno",
+      "Dióxido de carbono"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuántos huesos tiene aproximadamente el cuerpo humano adulto?",
+    "options": [
+      "406",
+      "306",
+      "106",
+      "206"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el órgano que bombea la sangre?",
+    "options": [
+      "Corazón",
+      "Pulmón",
+      "Hígado",
+      "Riñón"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué animal es conocido como el rey de la selva?",
+    "options": [
+      "Elefante",
+      "Oso",
+      "Tigre",
+      "León"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el estado del agua a 0 grados Celsius o menos?",
+    "options": [
+      "Gaseoso",
+      "Plasma",
+      "Sólido",
+      "Líquido"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué estrella es el centro de nuestro sistema solar?",
+    "options": [
+      "Polaris",
+      "La Luna",
+      "Sirio",
+      "El Sol"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
+    "options": [
+      "Nitrógeno",
+      "Argón",
+      "Oxígeno",
+      "Dióxido de carbono"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué parte del cuerpo se usa para oler?",
+    "options": [
+      "Nariz",
+      "Ojo",
+      "Lengua",
+      "Oído"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuántas patas tiene un insecto adulto?",
+    "options": [
+      "Diez",
+      "Cuatro",
+      "Seis",
+      "Ocho"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué planeta es conocido como el planeta rojo?",
+    "options": [
+      "Venus",
+      "Saturno",
+      "Marte",
+      "Júpiter"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el metal líquido a temperatura ambiente?",
+    "options": [
+      "Cobre",
+      "Plomo",
+      "Hierro",
+      "Mercurio"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué órgano permite respirar?",
+    "options": [
+      "Pulmones",
+      "Cerebro",
+      "Corazón",
+      "Estómago"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el satélite natural de la Tierra?",
+    "options": [
+      "La Luna",
+      "Titán",
+      "Fobos",
+      "Marte"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué tipo de animal es la ballena?",
+    "options": [
+      "Pez",
+      "Anfibio",
+      "Mamífero",
+      "Reptil"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el sentido asociado a los ojos?",
+    "options": [
+      "Olfato",
+      "Tacto",
+      "Vista",
+      "Gusto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué compuesto es esencial para la vida y cubre la mayor parte de la Tierra?",
+    "options": [
+      "Hielo seco",
+      "Petróleo",
+      "Agua",
+      "Arena"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el símbolo químico del hidrógeno?",
+    "options": [
+      "Hd",
+      "He",
+      "Hy",
+      "H"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué fuerza hace que los objetos caigan al suelo?",
+    "options": [
+      "Electricidad",
+      "Gravedad",
+      "Fricción",
+      "Magnetismo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuál es el animal terrestre más grande?",
+    "options": [
+      "Jirafa",
+      "Rinoceronte",
+      "Elefante africano",
+      "Hipopótamo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué órgano controla el cuerpo y los pensamientos?",
+    "options": [
+      "Hígado",
+      "Corazón",
+      "Pulmón",
+      "Cerebro"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Cuántos colores tiene el arcoíris?",
+    "options": [
+      "Ocho",
+      "Seis",
+      "Siete",
+      "Cinco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "easy",
+    "text": "¿Qué planeta tiene anillos visibles muy famosos?",
+    "options": [
+      "Venus",
+      "Marte",
+      "Mercurio",
+      "Saturno"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del sodio?",
+    "options": [
+      "Sd",
+      "So",
+      "Na",
+      "N"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué científico propuso la teoría de la relatividad?",
+    "options": [
+      "Nikola Tesla",
+      "Albert Einstein",
+      "Galileo Galilei",
+      "Isaac Newton"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es la unidad básica de la vida?",
+    "options": [
+      "El átomo",
+      "La célula",
+      "La molécula",
+      "El tejido"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué gas se libera durante la fotosíntesis?",
+    "options": [
+      "Dióxido de carbono",
+      "Oxígeno",
+      "Metano",
+      "Nitrógeno"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el planeta más grande del sistema solar?",
+    "options": [
+      "Neptuno",
+      "Júpiter",
+      "Urano",
+      "Saturno"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué tipo de sangre es donante universal?",
+    "options": [
+      "O negativo",
+      "AB positivo",
+      "A positivo",
+      "B negativo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el número atómico del carbono?",
+    "options": [
+      "12",
+      "6",
+      "8",
+      "4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué tipo de roca se forma por enfriamiento de magma?",
+    "options": [
+      "Sedimentaria",
+      "Ígnea",
+      "Metamórfica",
+      "Caliza"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el proceso por el que el agua pasa de líquido a gas?",
+    "options": [
+      "Fusión",
+      "Evaporación",
+      "Condensación",
+      "Sublimación"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué órgano produce la insulina?",
+    "options": [
+      "Páncreas",
+      "Bazo",
+      "Hígado",
+      "Riñón"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es la velocidad aproximada de la luz en el vacío?",
+    "options": [
+      "150.000 km/s",
+      "30.000 km/s",
+      "300.000 km/s",
+      "3.000 km/s"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué vitamina produce el cuerpo con la luz solar?",
+    "options": [
+      "Vitamina C",
+      "Vitamina K",
+      "Vitamina A",
+      "Vitamina D"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el símbolo químico del hierro?",
+    "options": [
+      "Hi",
+      "Ir",
+      "Fe",
+      "Fr"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué planeta gira sobre su lado, casi acostado?",
+    "options": [
+      "Saturno",
+      "Urano",
+      "Marte",
+      "Neptuno"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es la partícula con carga negativa del átomo?",
+    "options": [
+      "Protón",
+      "Neutrón",
+      "Electrón",
+      "Fotón"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué tejido conecta los músculos a los huesos?",
+    "options": [
+      "Ligamento",
+      "Cartílago",
+      "Membrana",
+      "Tendón"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el pH considerado neutro?",
+    "options": [
+      "0",
+      "10",
+      "7",
+      "14"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué gas noble se usa en los letreros luminosos rojos?",
+    "options": [
+      "Kriptón",
+      "Argón",
+      "Helio",
+      "Neón"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es la galaxia donde se encuentra la Tierra?",
+    "options": [
+      "Sombrero",
+      "Triángulo",
+      "Andrómeda",
+      "Vía Láctea"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué molécula transporta el oxígeno en la sangre?",
+    "options": [
+      "Insulina",
+      "Colágeno",
+      "Glucosa",
+      "Hemoglobina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el hueso más largo del cuerpo humano?",
+    "options": [
+      "Húmero",
+      "Tibia",
+      "Radio",
+      "Fémur"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué científica recibió dos premios Nobel por su trabajo con la radiactividad?",
+    "options": [
+      "Ada Lovelace",
+      "Marie Curie",
+      "Lise Meitner",
+      "Rosalind Franklin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Cuál es el componente principal del aire que respiramos por volumen?",
+    "options": [
+      "Oxígeno",
+      "Nitrógeno",
+      "Ozono",
+      "Vapor de agua"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Cuál es el elemento químico con número atómico 79?",
+    "options": [
+      "Mercurio",
+      "Plata",
+      "Platino",
+      "Oro"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Qué orgánulo es responsable de producir energía en la célula?",
+    "options": [
+      "Ribosoma",
+      "Mitocondria",
+      "Núcleo",
+      "Lisosoma"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Cuál es la primera ley de Newton también llamada ley de?",
+    "options": [
+      "Acción y reacción",
+      "Gravitación",
+      "Inercia",
+      "Conservación"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Qué tipo de enlace comparte electrones entre átomos?",
+    "options": [
+      "De hidrógeno",
+      "Metálico",
+      "Covalente",
+      "Iónico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Cuál es la unidad del Sistema Internacional para la fuerza?",
+    "options": [
+      "Newton",
+      "Pascal",
+      "Vatio",
+      "Julio"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Qué fenómeno explica la curvatura de la luz por la gravedad?",
+    "options": [
+      "Difracción",
+      "Refracción",
+      "Efecto Doppler",
+      "Lente gravitacional"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Cuál es el nombre del proceso de división celular que produce gametos?",
+    "options": [
+      "Citocinesis",
+      "Apoptosis",
+      "Meiosis",
+      "Mitosis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Qué partícula subatómica fue descubierta en el LHC en 2012?",
+    "options": [
+      "Bosón de Higgs",
+      "Quark top",
+      "Gluón",
+      "Neutrino"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Cuál es la temperatura del cero absoluto en grados Celsius?",
+    "options": [
+      "-459 °C",
+      "0 °C",
+      "-273,15 °C",
+      "-100 °C"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Qué ácido nucleico almacena la información genética?",
+    "options": [
+      "ATP",
+      "ADN",
+      "NADH",
+      "ARN"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Cuál es el elemento más abundante en el universo?",
+    "options": [
+      "Helio",
+      "Carbono",
+      "Oxígeno",
+      "Hidrógeno"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "hard",
+    "text": "¿Qué ley establece que la presión y el volumen de un gas son inversamente proporcionales a temperatura constante?",
+    "options": [
+      "Ley de Charles",
+      "Ley de Boyle",
+      "Ley de Gay-Lussac",
+      "Ley de Avogadro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "ciencia",
+    "difficulty": "medium",
+    "text": "¿Qué planeta es el más caliente del sistema solar?",
+    "options": [
+      "Venus",
+      "Marte",
+      "Mercurio",
+      "Júpiter"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 7 + 5?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "13"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 9 x 3?",
+    "options": [
+      "21",
+      "27",
+      "24",
+      "30"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 100 dividido entre 4?",
+    "options": [
+      "30",
+      "40",
+      "20",
+      "25"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuántos lados tiene un triángulo?",
+    "options": [
+      "Cinco",
+      "Dos",
+      "Tres",
+      "Cuatro"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 15 - 8?",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuál es el número par entre estas opciones?",
+    "options": [
+      "15",
+      "7",
+      "12",
+      "9"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuántos lados tiene un cuadrado?",
+    "options": [
+      "Cuatro",
+      "Tres",
+      "Seis",
+      "Cinco"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 6 x 6?",
+    "options": [
+      "30",
+      "36",
+      "12",
+      "42"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es la mitad de 50?",
+    "options": [
+      "30",
+      "20",
+      "100",
+      "25"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 8 + 8?",
+    "options": [
+      "15",
+      "14",
+      "18",
+      "16"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuál es el siguiente número primo después del 2?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 10 x 10?",
+    "options": [
+      "100",
+      "1000",
+      "10",
+      "50"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuántos minutos tiene una hora?",
+    "options": [
+      "45",
+      "30",
+      "100",
+      "60"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 3 x 4?",
+    "options": [
+      "16",
+      "9",
+      "12",
+      "7"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuál es el resultado de 20 + 30?",
+    "options": [
+      "70",
+      "50",
+      "40",
+      "60"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuántos grados tiene un ángulo recto?",
+    "options": [
+      "45",
+      "90",
+      "180",
+      "360"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 5 al cuadrado?",
+    "options": [
+      "20",
+      "55",
+      "10",
+      "25"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 14 - 9?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuántas unidades hay en una docena?",
+    "options": [
+      "12",
+      "10",
+      "13",
+      "11"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 1 + 1 + 1?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 40 dividido entre 8?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuál es el número impar entre estas opciones?",
+    "options": [
+      "8",
+      "11",
+      "10",
+      "4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuánto es 2 x 9?",
+    "options": [
+      "18",
+      "16",
+      "20",
+      "11"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "easy",
+    "text": "¿Cuántos lados tiene un pentágono?",
+    "options": [
+      "Seis",
+      "Cinco",
+      "Cuatro",
+      "Siete"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es 12 x 12?",
+    "options": [
+      "132",
+      "144",
+      "124",
+      "154"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el valor de x en la ecuación 2x = 18?",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es el 25% de 200?",
+    "options": [
+      "100",
+      "75",
+      "25",
+      "50"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el área de un rectángulo de 5 por 6?",
+    "options": [
+      "20",
+      "30",
+      "36",
+      "11"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto suman los ángulos internos de un triángulo?",
+    "options": [
+      "90",
+      "360",
+      "270",
+      "180"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es la raíz cuadrada de 81?",
+    "options": [
+      "8",
+      "11",
+      "7",
+      "9"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es 7 x 8?",
+    "options": [
+      "56",
+      "58",
+      "48",
+      "54"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el siguiente número en la secuencia 2, 4, 8, 16?",
+    "options": [
+      "32",
+      "20",
+      "18",
+      "24"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es 3 elevado a la 3?",
+    "options": [
+      "27",
+      "81",
+      "9",
+      "18"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el mínimo común múltiplo de 4 y 6?",
+    "options": [
+      "24",
+      "10",
+      "6",
+      "12"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es 150 dividido entre 5?",
+    "options": [
+      "25",
+      "45",
+      "30",
+      "35"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el máximo común divisor de 12 y 18?",
+    "options": [
+      "6",
+      "9",
+      "2",
+      "3"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuántos grados tiene la suma de ángulos internos de un cuadrilátero?",
+    "options": [
+      "180",
+      "270",
+      "360",
+      "540"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el valor de x si x + 7 = 20?",
+    "options": [
+      "27",
+      "12",
+      "14",
+      "13"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es 0,5 + 0,75?",
+    "options": [
+      "1,5",
+      "0,125",
+      "1,25",
+      "1"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el perímetro de un cuadrado de lado 9?",
+    "options": [
+      "27",
+      "36",
+      "81",
+      "18"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es el 10% de 350?",
+    "options": [
+      "350",
+      "3,5",
+      "30",
+      "35"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el número que falta: 5, 10, 15, ?, 25?",
+    "options": [
+      "16",
+      "22",
+      "20",
+      "18"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es 11 x 11?",
+    "options": [
+      "121",
+      "101",
+      "131",
+      "111"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es la fracción equivalente a 0,25?",
+    "options": [
+      "1/4",
+      "1/5",
+      "1/2",
+      "1/3"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuánto es 9 x 6?",
+    "options": [
+      "56",
+      "54",
+      "48",
+      "52"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuántos vértices tiene un cubo?",
+    "options": [
+      "10",
+      "8",
+      "12",
+      "6"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el valor aproximado del número pi?",
+    "options": [
+      "3,14",
+      "2,71",
+      "4,13",
+      "1,61"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es la derivada de x al cuadrado respecto a x?",
+    "options": [
+      "x",
+      "2",
+      "2x",
+      "x al cubo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el resultado de 2 elevado a la 10?",
+    "options": [
+      "512",
+      "256",
+      "2048",
+      "1024"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el valor del logaritmo en base 10 de 1000?",
+    "options": [
+      "4",
+      "2",
+      "10",
+      "3"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es la hipotenusa de un triángulo rectángulo de catetos 3 y 4?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "12"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el factorial de 5?",
+    "options": [
+      "120",
+      "25",
+      "100",
+      "60"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es la suma de los primeros 10 números naturales?",
+    "options": [
+      "55",
+      "45",
+      "100",
+      "50"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el valor de x en x al cuadrado igual a 144?",
+    "options": [
+      "10",
+      "14",
+      "12",
+      "11"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es la fórmula del área de un círculo?",
+    "options": [
+      "pi por diámetro",
+      "pi por r al cuadrado",
+      "r al cuadrado",
+      "2 por pi por r"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el siguiente número de la sucesión de Fibonacci tras 5 y 8?",
+    "options": [
+      "13",
+      "11",
+      "15",
+      "12"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el valor de la integral indefinida de 1 dx?",
+    "options": [
+      "x + C",
+      "1",
+      "0",
+      "ln x"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuántos números primos hay entre 1 y 10?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "medium",
+    "text": "¿Cuál es el resultado de 18 dividido entre 3?",
+    "options": [
+      "6",
+      "9",
+      "4",
+      "5"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "category": "matematicas",
+    "difficulty": "hard",
+    "text": "¿Cuál es el valor de 0 factorial?",
+    "options": [
+      "1",
+      "Indefinido",
+      "0",
+      "Infinito"
+    ],
+    "correctIndex": 0
+  }
+]
