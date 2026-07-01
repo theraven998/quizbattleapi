@@ -13,8 +13,8 @@ import friendsRouter from './routes/friends';
 import questionsRouter from './routes/questions';
 import roomsRouter from './routes/rooms';
 import matchesRouter from './routes/matches';
-import prankRouter from './routes/prank';
 import dailyRouter from './routes/daily';
+import quizzesRouter from './routes/quizzes';
 import leaderboardRouter from './routes/leaderboard';
 
 import { registerGameHandler } from './sockets/gameHandler';
@@ -39,9 +39,8 @@ app.use('/api', questionsRouter);               // GET /api/categories
 app.use('/api/rooms', roomsRouter);
 app.use('/api/matches', matchesRouter);
 app.use('/api/daily', dailyRouter);
+app.use('/api/quizzes', quizzesRouter);
 app.use('/api/leaderboard', leaderboardRouter);
-app.use('/api/users', prankRouter);   // POST /api/users/fcm-token
-app.use('/api/prank', prankRouter);   // POST /api/prank/:friendId
 
 // ── Socket.IO ─────────────────────────────────────────────────────────────────
 registerGameHandler(io);

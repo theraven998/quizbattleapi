@@ -15,11 +15,21 @@ export interface IRoomSettings {
 
 export type RoomStatus = 'lobby' | 'playing' | 'finished';
 
+// Snapshot de una pregunta de quiz embebida en la sala. Es la fuente de verdad
+// de la partida cuando se juega un tema, en vez de muestrear `Question`.
+export interface IRoomQuestion {
+  text: string;
+  options: string[];
+  correctIndex: number;
+}
+
 export interface IRoom extends Document {
   code: string;
   host: Types.ObjectId;
   players: IRoomPlayer[];
   categories: string[];
+  quizId?: Types.ObjectId;
+  embeddedQuestions: IRoomQuestion[];
   settings: IRoomSettings;
   solo: boolean;
   ranked: boolean;
@@ -28,6 +38,15 @@ export interface IRoom extends Document {
   currentIndex: number;
   createdAt: Date;
 }
+
+const RoomQuestionSchema = new Schema<IRoomQuestion>(
+  {
+    text: { type: String, required: true },
+    options: { type: [String], required: true },
+    correctIndex: { type: Number, required: true },
+  },
+  { _id: false }
+);
 
 const RoomPlayerSchema = new Schema<IRoomPlayer>(
   {
@@ -46,6 +65,8 @@ const RoomSchema = new Schema<IRoom>(
     host: { type: Schema.Types.ObjectId, ref: 'User', required: true },
     players: [RoomPlayerSchema],
     categories: [{ type: String }],
+    quizId: { type: Schema.Types.ObjectId, ref: 'Quiz' },
+    embeddedQuestions: { type: [RoomQuestionSchema], default: [] },
     settings: {
       numQuestions: { type: Number, default: 10 },
       timePerQ: { type: Number, default: 20000 },

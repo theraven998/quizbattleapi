@@ -2,6 +2,7 @@ import { Server, Socket } from 'socket.io';
 import jwt from 'jsonwebtoken';
 import { Room, IRoom } from '../models/Room';
 import { Question } from '../models/Question';
+import { Quiz } from '../models/Quiz';
 import { Match } from '../models/Match';
 import { User } from '../models/User';
 import { calcScore } from '../services/scoring';
@@ -206,6 +207,34 @@ export function registerGameHandler(io: Server): void {
 
 // ── helpers ──────────────────────────────────────────────────────────────────
 
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j]!, a[i]!];
+  }
+  return a;
+}
+
+// Preguntas de la partida en orden, desde el snapshot del quiz (embeddedQuestions)
+// o, si no hay, desde la colección Question por los questionIds de la sala.
+async function getRoomQuestions(
+  room: IRoom
+): Promise<Array<{ text: string; options: string[]; correctIndex: number }>> {
+  if (room.embeddedQuestions && room.embeddedQuestions.length > 0) {
+    return room.embeddedQuestions.map((q) => ({
+      text: q.text,
+      options: q.options,
+      correctIndex: q.correctIndex,
+    }));
+  }
+  const qs = await Question.find({ _id: { $in: room.questionIds } });
+  return room.questionIds
+    .map((id) => qs.find((q) => String(q._id) === String(id)))
+    .filter(Boolean)
+    .map((q) => ({ text: q!.text, options: q!.options, correctIndex: q!.correctIndex }));
+}
+
 // Atomically transition lobby -> playing and launch the first question.
 // Returns 'ok' or an error message string. Uses a conditional update on
 // status so concurrent start triggers (host button + auto-start) can't
@@ -220,24 +249,35 @@ async function beginGame(io: Server, code: string): Promise<string> {
     return `Need at least ${minPlayers} player(s) to start`;
   }
 
-  const questions = await Question.aggregate([
-    { $match: { category: { $in: room.categories } } },
-    { $sample: { size: room.settings.numQuestions } },
-  ]);
-  if (questions.length === 0) {
-    return 'No questions found for selected categories';
+  // Dos fuentes de preguntas: un quiz temático (preguntas embebidas) o el
+  // muestreo por categoría de la colección Question.
+  let questions: Array<{ _id?: Types.ObjectId; text: string; options: string[]; correctIndex: number }>;
+  let claim: Record<string, unknown>;
+
+  if (room.quizId) {
+    const quiz = await Quiz.findById(room.quizId).lean();
+    if (!quiz || quiz.questions.length === 0) {
+      return 'Quiz not found or empty';
+    }
+    questions = shuffle(quiz.questions)
+      .slice(0, room.settings.numQuestions)
+      .map((q) => ({ text: q.text, options: q.options, correctIndex: q.correctIndex }));
+    claim = { status: 'playing', currentIndex: 0, questionIds: [], embeddedQuestions: questions };
+  } else {
+    questions = await Question.aggregate([
+      { $match: { category: { $in: room.categories } } },
+      { $sample: { size: room.settings.numQuestions } },
+    ]);
+    if (questions.length === 0) {
+      return 'No questions found for selected categories';
+    }
+    claim = { status: 'playing', currentIndex: 0, questionIds: questions.map((q) => q._id), embeddedQuestions: [] };
   }
 
   // Conditional claim: only the call that flips lobby->playing proceeds.
   const claimed = await Room.findOneAndUpdate(
     { code, status: 'lobby' },
-    {
-      $set: {
-        status: 'playing',
-        currentIndex: 0,
-        questionIds: questions.map((q) => q._id),
-      },
-    },
+    { $set: claim },
     { new: true }
   );
   if (!claimed) return 'Game already started';
@@ -286,7 +326,7 @@ function emitRoomState(io: Server, room: IRoom) {
 async function sendQuestion(
   io: Server,
   room: IRoom,
-  questions: Array<{ _id: Types.ObjectId; text: string; options: string[]; correctIndex: number }>
+  questions: Array<{ text: string; options: string[]; correctIndex: number }>
 ) {
   const code = room.code;
   const idx = room.currentIndex;
@@ -323,9 +363,8 @@ async function revealAndAdvance(io: Server, code: string) {
   const room = await Room.findOne({ code });
   if (!room || room.status !== 'playing') return;
 
-  const qId = room.questionIds[room.currentIndex];
-  if (!qId) return;
-  const question = await Question.findById(qId);
+  const questions = await getRoomQuestions(room);
+  const question = questions[room.currentIndex];
   if (!question) return;
 
   const timePerQ = room.settings.timePerQ;
@@ -354,7 +393,7 @@ async function revealAndAdvance(io: Server, code: string) {
     picks,
   });
 
-  const isLast = room.currentIndex >= room.questionIds.length - 1;
+  const isLast = room.currentIndex >= questions.length - 1;
 
   if (isLast) {
     // Wait 3s then end game
@@ -366,17 +405,12 @@ async function revealAndAdvance(io: Server, code: string) {
     room.currentIndex += 1;
     await room.save();
 
-    // Pre-fetch next question for the timer callback
-    const nextQId = room.questionIds[room.currentIndex];
-    if (!nextQId) return;
-
     setRoomTimer(code, async () => {
       const freshRoom = await Room.findOne({ code });
       if (!freshRoom || freshRoom.status !== 'playing') return;
-      const qs = await Question.find({ _id: { $in: freshRoom.questionIds } });
-      // Reorder to match questionIds order
-      const ordered = freshRoom.questionIds.map((id) => qs.find((q) => String(q._id) === String(id))!);
-      await sendQuestion(io, freshRoom, ordered as Parameters<typeof sendQuestion>[2]);
+      const qs = await getRoomQuestions(freshRoom);
+      if (!qs[freshRoom.currentIndex]) return;
+      await sendQuestion(io, freshRoom, qs as Parameters<typeof sendQuestion>[2]);
     }, 3000);
   }
 }
@@ -390,7 +424,7 @@ async function endGame(io: Server, code: string) {
 
   // Aciertos por jugador y total de preguntas (estado en memoria de la partida)
   const state = getRoomState(code);
-  const total = state?.total ?? room.questionIds.length;
+  const total = state?.total ?? (room.embeddedQuestions?.length || room.questionIds.length);
   const correctOf = (uid: string) => state?.correct.get(uid) ?? 0;
 
   // Build ranking

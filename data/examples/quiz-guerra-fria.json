@@ -1,0 +1,33 @@
+{
+  "title": "Guerra Fría",
+  "slug": "guerra-fria",
+  "description": "Tensiones, crisis y protagonistas del conflicto entre EE.UU. y la URSS (1947-1991).",
+  "icon": "🧊",
+  "color": "#1E40AF",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "¿En qué año cayó el Muro de Berlín?",
+      "options": ["1987", "1989", "1991", "1985"],
+      "correctIndex": 1,
+      "explanation": "El Muro cayó el 9 de noviembre de 1989."
+    },
+    {
+      "text": "¿Qué crisis de 1962 llevó al mundo al borde de una guerra nuclear?",
+      "options": [
+        "Crisis de Suez",
+        "Crisis de los misiles de Cuba",
+        "Bloqueo de Berlín",
+        "Guerra de Corea"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Crisis de los misiles de Cuba enfrentó a Kennedy y Jrushchov."
+    },
+    {
+      "text": "¿Qué alianza militar creó el bloque occidental en 1949?",
+      "options": ["Pacto de Varsovia", "OTAN", "COMECON", "SEATO"],
+      "correctIndex": 1,
+      "explanation": "La OTAN se fundó en 1949; el Pacto de Varsovia fue la respuesta soviética en 1955."
+    }
+  ]
+}

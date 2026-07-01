@@ -8,13 +8,18 @@ const router = Router();
 
 router.use(authMiddleware);
 
-const CreateRoomSchema = z.object({
-  categories: z.array(z.string()).min(1),
-  numQuestions: z.number().int().min(3).max(20).default(10),
-  timePerQ: z.number().int().min(5000).max(60000).default(20000),
-  solo: z.boolean().default(false),
-  ranked: z.boolean().optional().default(false),
-});
+const CreateRoomSchema = z
+  .object({
+    categories: z.array(z.string()).default([]),
+    quizId: z.string().optional(),
+    numQuestions: z.number().int().min(3).max(20).default(10),
+    timePerQ: z.number().int().min(5000).max(60000).default(20000),
+    solo: z.boolean().default(false),
+    ranked: z.boolean().optional().default(false),
+  })
+  .refine((d) => !!d.quizId || d.categories.length >= 1, {
+    message: 'Provide categories or a quizId',
+  });
 
 router.post('/', async (req: AuthRequest, res: Response, next: NextFunction) => {
   try {
@@ -33,6 +38,7 @@ router.post('/', async (req: AuthRequest, res: Response, next: NextFunction) => 
         },
       ],
       categories: body.categories,
+      quizId: body.quizId,
       settings: { numQuestions: body.numQuestions, timePerQ: body.timePerQ },
       solo: body.solo,
       ranked: body.ranked,
